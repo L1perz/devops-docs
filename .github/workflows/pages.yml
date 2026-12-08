@@ -32,7 +32,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements-dev.txt
       - name: Build documentation
-        run: mkdocs build --strict --site-dir site
+        run: mkdocs build --strict --config-file mkdocs.publish.yml --site-dir site
       - name: Record build metadata
         run: |
           printf 'commit=%s\nrun=%s\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > site/build.txt
