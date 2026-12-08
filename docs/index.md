@@ -1,6 +1,6 @@
 # DevOps Operations Handbook
 
-**Версия: 1.**
+**Версия: 2.**
 
 Python проверяется Pylint, документация собирается MkDocs. После слияния в main артефакт публикуется в GitHub Pages.
 
